@@ -1,0 +1,145 @@
+.whole{
+  width: 100%;
+  height: 120vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.semiwhole{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.head{
+  width: 100%;
+  height: 15%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.headspan{
+  width: 100%;
+  height: 30%;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  
+  align-items: center;
+  background: #C8C0B8;
+}
+
+.headnav{
+  width: 98%;
+  height: 40%;
+  background: #FFFFFF;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.headleft{
+  width: 40%;
+  height: 100%;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+  font-size: 13px;
+}
+
+.headcenter{
+  width: 20%;
+  height: 100%;
+  align-items: center;
+  color: rgb(168, 91, 240);
+  display: flex;
+  font-weight: bold;
+  font-size: 22px;
+  justify-content: center;
+}
+
+.headright{
+  width: 40%;
+  height: 100%;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+  justify-content: end;
+  display: flex;
+}
+
+.headdiv{
+  width: 100%;
+  height: 30%;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  display: flex;
+  border: 1px solid rgb(230, 229, 229);
+
+  p{
+    font-size: 14px;
+  }
+
+  .divp1{
+    font-weight: bold;
+  }
+
+  .divp2{
+    color: red;
+  }
+}
+
+.hero{
+  width: 100%;
+  height: 85%;
+  background-image: url("https://media.everlane.com/image/upload/c_scale,dpr_1.5,f_auto,q_auto,w_auto/v1/i/287f132e_b7a8.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+
+.heroart{
+  width: 50%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+
+  .heroul{
+  width: 100%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  h3{
+    font-size: 30px;
+    color: #FFFFFF;
+  }
+
+  p{
+    font-size: 17px;
+    color: #FFFFFF;
+    text-align: center;
+  }
+}
+
+   p{
+    font-size: 17px;
+    color: #FFFFFF;
+    text-align: center;
+  }
+}
+
+
+
